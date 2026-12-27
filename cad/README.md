@@ -1,6 +1,6 @@
 # CAD license
 
-Copyright (c) 2026 The trashbots contributors
+Copyright (c) 2026 Josef Sanchez
 
 SPDX-License-Identifier: CERN-OHL-S-2.0
 

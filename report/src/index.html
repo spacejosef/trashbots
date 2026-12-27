@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Neighborhood trash bots</title>
+<meta name="claude:search" content="Design report for a low-cost open source robot that picks up litter on sidewalks and in parks. Play 3D simulations of each design, open the CAD models, compare pickup scores, watch an hour of patrol on a map and read the parts cost. Also called a litter robot study or trash Roomba report.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>/*FONTS*/
+:root{color-scheme:light dark;--bg:light-dark(#f4f5f0,#101713);--card:light-dark(#ffffff,#19221d);--ink:light-dark(#16201a,#edf2ec);--soft:light-dark(#4f5b53,#a9b6ad);--line:light-dark(#d5dad0,#324038);
+--deep:light-dark(#0f4a30,#0b2c1e);--bot:light-dark(#1f7a4d,#3aa56f);--seq:light-dark(#17633e,#4cbb82);--on-seq:light-dark(#fff,#07130c);--rest:light-dark(#a9b1a8,#66736b);--accent:light-dark(#d94f08,#ff7a33);--warn:light-dark(#fff0e6,#33200f);
+--map-walk:light-dark(#dcdfd6,#2a332d);--map-park:light-dark(#cfe0b8,#25381f);--map-tree:light-dark(#5f8a45,#4d7a3a);--map-path:light-dark(#ffffffcc,#ffffff26);
+--c0:light-dark(#257de0,#338ced);--c1:light-dark(#f47230,#e76624);--c2:light-dark(#00b894,#00a888);--c3:light-dark(#f2a600,#d28e05);--c4:light-dark(#ee7fac,#e24d8b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,system-ui,sans-serif;font-weight:600;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,4.6vw,56px);letter-spacing:-.02em}h2{font-size:clamp(28px,3.4vw,42px);letter-spacing:-.015em}h3{font-size:20px;line-height:1.25}
+p{margin:0;max-width:66ch;text-wrap:pretty}a{color:inherit;text-underline-offset:3px}
+.band{padding:clamp(44px,6vw,84px) max(5vw,16px)}.in{max-width:1240px;margin:auto;display:grid;gap:clamp(22px,3vw,36px)}
+.white{background:var(--card)}.lede{font-size:18.5px}.soft{color:var(--soft)}.note{font-size:14.5px;color:var(--soft)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(24px,4vw,56px)}.head{display:grid;gap:14px;align-content:start}ul.plain{align-content:start}#cad-name:empty{display:none}
+button{font:500 15px/1.2 Inter,system-ui,sans-serif;min-height:44px;padding:10px 16px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+button:hover{border-color:var(--bot)}button[aria-pressed=true]{background:var(--deep);color:#fff;border-color:var(--deep)}:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.set{display:flex;flex-wrap:wrap;gap:8px}input[type=range]{accent-color:var(--accent);height:44px;flex:1 1 180px}
+/* first screen */
+.hero{background:var(--deep);color:#fff;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);min-height:min(88vh,800px)}
+.hero>div:first-child{padding:clamp(36px,5vw,76px) clamp(20px,3.4vw,56px) clamp(28px,4vw,56px) max(5vw,16px);display:flex;flex-direction:column;gap:22px;justify-content:center}
+.hero p{font-size:18px}.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:8px 0 0;padding:18px 0 0;border-top:1px solid #ffffff40}
+.facts dt{font:600 clamp(28px,3vw,40px)/1 "Space Grotesk",sans-serif}.facts dd{margin:6px 0 0;font-size:14px;line-height:1.35;color:#d9e9de}.facts div{display:flex;flex-direction:column}
+.stage{position:relative;overflow:hidden;background:#e6eae0}.stage canvas{display:block;position:absolute;inset:0;cursor:grab}
+.tag{position:absolute;left:14px;bottom:14px;background:#fffffff0;color:#16201a;border-radius:9px;padding:8px 12px;font-size:14.5px;line-height:1.35;max-width:calc(100% - 28px);pointer-events:none}.tag b{font-variant-numeric:tabular-nums}
+.jump{display:flex;gap:22px;overflow-x:auto;padding:14px max(5vw,16px);background:var(--card);border-bottom:1px solid var(--line);font-size:15px}.jump a{flex:none;text-decoration:none;padding:6px 0}.jump a:hover{text-decoration:underline}
+/* lists that carry the argument */
+.points{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:clamp(20px,3vw,40px);margin:0;padding:0;list-style:none}.points li{display:grid;gap:8px;align-content:start;border-top:2px solid var(--ink);padding-top:14px}.points b.big{font:600 34px/1 "Space Grotesk",sans-serif}
+.film{display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:16px}.film .stage{height:clamp(320px,52vw,600px);border-radius:14px}.film .side{display:grid;gap:8px;align-content:start}.film .side button{text-align:left}.ctl{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.bars{display:grid;gap:10px}.bar{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr) auto;gap:12px;align-items:center}.bar span{line-height:1.25}.bar i{position:relative;height:22px;background:linear-gradient(var(--line),var(--line)) 0 100%/100% 1px no-repeat;display:block}.bar b{display:block;height:100%;background:var(--rest);border-radius:0 4px 4px 0}.bar.lead b{background:var(--bot)}.bar.lead span,.bar.lead em{font-weight:600}
+.bar u{position:absolute;top:50%;height:2px;background:var(--ink);opacity:.75}.bar em{font-style:normal;font-variant-numeric:tabular-nums;min-width:44px;text-align:right}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:15px}th,td{padding:9px 12px;text-align:left;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}thead th{font-weight:600}tr.sum>*{font-weight:700}
+#heat td,#heat thead th:not(:first-child){text-align:center}#heat td{border:2px solid var(--card)}#heat{min-width:640px}#heat .sum td{font-size:18px}#heat th.name{font-weight:500}mark{background:var(--warn);color:var(--accent);border-radius:5px;padding:1px 7px;font-size:13px;font-weight:600}
+.warn{background:var(--warn);border-radius:14px;padding:clamp(20px,3vw,32px);display:grid;gap:12px}
+#cad-stage{height:clamp(360px,56vw,640px);border-radius:14px}.mapbox{background:var(--card);border-radius:14px;padding:6px}#map{width:100%;display:block}
+.steps{counter-reset:s;list-style:none;margin:0;padding:0;display:grid;gap:26px}.steps li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 24px;align-items:center;border-top:1px solid var(--line);padding-top:20px}.steps li>div{display:grid;gap:6px}
+.stack-row{display:grid;grid-template-columns:120px minmax(0,1fr) 52px;gap:12px;align-items:center;margin-bottom:14px}.stack-row span{line-height:1.25}.stack-row div{display:flex;gap:2px;height:46px}.stack-row b:last-child{border-radius:0 4px 4px 0}.stack-row em{font:600 24px "Space Grotesk",sans-serif}#cost-stack{position:relative}.goal{position:absolute;top:-6px;bottom:0;left:calc(132px + (100% - 196px)*var(--x));border-left:2px dashed var(--ink);pointer-events:none}.goal span{position:absolute;top:-24px;left:-30px;font-weight:600;font-size:14.5px;white-space:nowrap}
+.c0{background:var(--c0)}.c1{background:var(--c1)}.c2{background:var(--c2)}.c3{background:var(--c3)}.c4{background:var(--c4)}#cost-key{list-style:none;display:flex;flex-wrap:wrap;gap:8px 22px;margin:0;padding:0;font-size:15px}#cost-key i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:7px}
+details summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}details summary::before{content:"+";font:600 22px "Space Grotesk";width:26px}details[open] summary::before{content:"\2212"}
+#tip{position:fixed;z-index:9;background:#16201a;color:#fff;font-size:14px;line-height:1.35;border-radius:8px;padding:8px 11px;max-width:280px;pointer-events:none}
+ul.plain{margin:0;padding-left:20px;display:grid;gap:9px;max-width:70ch}.src{font-size:14.5px;columns:2 320px;column-gap:40px;padding-left:18px;margin:0}.src li{margin-bottom:9px;break-inside:avoid;overflow-wrap:anywhere}
+footer{background:var(--deep);color:#fff}code{font-size:.92em}
+@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}.hero .stage{height:62vw;min-height:320px}.film{grid-template-columns:minmax(0,1fr)}.film .side{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.bar{grid-template-columns:minmax(0,1fr) auto}.bar i{grid-column:1/-1;grid-row:2}.steps li{grid-template-columns:minmax(0,1fr)}.steps button{justify-self:start}table{font-size:14px}th,td{padding:8px 7px}.stack-row{grid-template-columns:78px minmax(0,1fr) 48px}.goal{left:calc(90px + (100% - 150px)*var(--x))}}
+</style></head><body>
+<header class="hero"><div>
+<h1>A small robot that picks up {{lane_walk}} of the litter it drives over</h1>
+<p>Street Reel is the best of five designs I drew and tested in simulation. It works sidewalks and parks, and empties itself at a drop-off station. Nothing has been built yet, so treat every score here as a prediction.</p>
+<dl class="facts"><div><dt>{{one}}</dt><dd>to build one, against a $50 goal</dd></div><div><dt>{{bulk}}</dt><dd>each when buying for 1,000</dd></div><div><dt>{{scout_walk}}</dt><dd>of litter gone after an hour on 100 m of sidewalk</dd></div></dl>
+</div><div class="stage" id="hero-stage"><div class="tag"><b id="hero-count"></b><br>One of the better runs. The average is {{lane_walk}}. Drag to look around.</div></div></header>
+<nav class="jump"><a href="#answer">The short version</a><a href="#watch">Watch them work</a><a href="#scores">Scores</a><a href="#problems">What went wrong</a><a href="#cad">3D models</a><a href="#patrol">Finding its way</a><a href="#cost">Cost</a><a href="#hazards">Needles and glass</a><a href="#city">San Jose</a><a href="#next">What to do next</a></nav>
+<main>
+<section class="band" id="answer"><div class="in"><div class="head"><h2>Build two Street Reels before raising money</h2>
+<p class="lede">The idea holds up in simulation, with three weak spots you should know about.</p></div>
+<ol class="points">
+<li><h3>It costs more than $50</h3><p>About {{one}} for a single bot and {{bulk}} each at 1,000. A $50,000 budget pays for about {{bots}} working bots once you count spares, chargers and stations, not 1,000.</p></li>
+<li><h3>It misses things</h3><p>One pass gets {{lane_walk}} on worn sidewalk and {{lane_park}} in a park. The camera helps by sending it back to what it missed.</p></li>
+<li><h3>Needles are not solved</h3><p>In mixed litter it got {{needle_walk}} of needles on sidewalk. That is useful, but nobody should call a block needle-free because a bot went by.</p></li></ol></div></section>
+
+<section class="band white" id="watch"><div class="in"><div class="head"><h2>Watch them work</h2><p>These are the actual test runs, played back in 3D. Each lane is 3 meters long with 24 pieces of litter, including a needle and two bits of glass.</p></div>
+<div class="film"><div class="stage" id="film-stage"><div class="tag"><b id="film-count"></b></div></div><div class="side" id="film-pick"></div></div>
+<div class="ctl"><button id="film-play">Pause</button><button id="film-slow" aria-pressed="false">Slow motion</button><input id="film-seek" type="range" min="0" step="0.01" aria-label="Position in the replay"><span id="film-time" class="soft"></span></div>
+<p id="film-say"></p><p class="note">Single runs vary a lot. The averages in the next section are what count.</p></div></section>
+
+<section class="band" id="scores"><div class="in"><div class="head"><h2>The rake ties on sidewalks, the reel wins in parks</h2><p>Share of 24 mixed pieces collected in one pass, averaged over {{lanes}} lanes the designs had never seen. The thin line shows how sure the average is.</p></div>
+<div class="two"><div class="head"><h3>Worn sidewalk</h3><div class="bars" id="lane-walk"></div></div><div class="head"><h3>Bumpy park ground</h3><div class="bars" id="lane-park"></div></div></div>
+<p>The two reel bars in the park are the same bot. For parks, you bolt its front wheels 10 cm further back and let the scoop hang free. The grabber is missing here because it handles one piece at a time.</p>
+<div class="head"><h3>What each design can and cannot pick up</h3><p class="soft">One piece alone on the ground, {{trials}} tries per box across smooth, worn and bumpy ground. Easier than real litter, but it shows where each design fails. On perfectly smooth ground the reel often pushes flat wrappers and crushed cans along instead of lifting them, which pulls its numbers down here.</p></div>
+<div class="scroll"><table id="heat"></table></div></div></section>
+
+<section class="band white" id="problems"><div class="in"><div class="head"><h2>Four problems that shaped the design</h2></div>
+<ol class="steps">
+<li><div><h3>Cans jammed the first wheel</h3><p>It had four short paddles on a pipe, with little room between them. It picked up {{first}} of single pieces and stalled about {{first_jams}} times per 100 tries, often more than once on the same can. Opening the middle, as on a grain harvester, gave cans and bottles somewhere to go.</p></div><button data-show="jam">Watch it jam</button></li>
+<li><div><h3>Small things slipped under on lumpy ground</h3><p>A stiff scoop rests on the high spots and leaves gaps. Cutting the scoop into ten fingers and each flap into five strips raised single-piece pickup in the park from {{open_park}} to {{reel_park1}}.</p></div><button data-show="reel_park">Watch the park run</button></li>
+<li><div><h3>A 3 mm sidewalk edge stopped it dead</h3><p>Single-piece tests never showed this. Whole-block tests did. San Jose only requires repairs above half an inch, or 13 mm, so raised slabs are normal. Front wheels right beside the scoop now lift it over. The price is weaker pickup on lumpy ground, so park bots keep the old wheel position.</p><div class="bars" id="fix-bars" style="margin-top:8px;max-width:560px"></div></div><button data-show="stuck">Watch it get stuck</button></li>
+<li><div><h3>The bin had to empty without hands</h3><p>With needles in the load, nobody should reach in. The bin floor is a trapdoor. A pin at the station opens it. In {{dumps}} simulated drops, {{emptied}} of the litter ended up in the tray. The tray holds about one load, so a busy station needs a deeper one.</p></div><button data-show="dump">Watch it empty</button></li></ol>
+<p><strong>Still open:</strong> I tested slab edges up to 6 mm, not the full 13. The bot also jams or stops about {{jams}} times per 3 meters of heavy litter. It frees itself by backing up, but that spills some and costs time.</p></div></section>
+
+<section class="band" id="cad"><div class="in"><div class="head"><h2>Every design as a 3D model</h2><p id="cad-say"></p></div>
+<div class="set" id="cad-pick"></div>
+<div class="stage" id="cad-stage"><div class="tag" id="cad-name"></div></div>
+<div class="ctl"><label for="cad-explode">Pull apart</label><input id="cad-explode" type="range" min="0" max="1" step="0.01" value="0"><button id="cad-glass" aria-pressed="false">See through the panels</button></div>
+<p class="note">The repo has STEP files for Fusion, FreeCAD or Onshape, STL files for 3D printing and DXF files for cutting the sheet parts. Parts are checked for collisions in CAD. None have been printed. The CAD and the 3D models on this page are licensed under CERN-OHL-S v2, source at github.com/spacejosef/trashbots.</p></div></section>
+
+<section class="band white" id="patrol"><div class="in"><div class="head"><h2>One cheap camera makes the difference</h2><p>One bot, one hour, 70 pieces of litter. Orange dots are litter, small squares are printed tags, and the green bot leaves a pale track where it has swept.</p></div>
+<div class="set" id="map-place"></div><div class="set" id="map-mode"></div>
+<div class="mapbox"><canvas id="map" role="img" aria-label="Map of the bot's path and the litter left"></canvas></div>
+<div class="ctl"><button id="map-play">Pause</button><input id="map-seek" type="range" min="0" max="3600" value="0" aria-label="Time in the hour"><span id="map-now"></span></div>
+<div class="two"><div class="head"><h3>Litter gone after an hour</h3><div class="bars" id="patrol-bars"></div><p class="note">Average of {{patrol_runs}} runs each.</p></div>
+<div class="head"><h3>Why the camera earns its $5 to $11</h3><p>Without it, small steering errors add up and the bot wandered off its patch in every run. Printed paper tags along the edge fix that, and a cheap ESP32 camera can read them.</p><p>The same camera spots larger litter, so the bot can skip clean ground. A GPS good enough for this costs more than the whole bot.</p><p class="note">Assumed, not tested: the camera notices 80% of big pieces and 30% of small ones within 1.2 m, and the battery lasts 1.6 hours. People, dogs and parked scooters are not in this simulation.</p></div></div></div></section>
+
+<section class="band" id="cost"><div class="in"><div class="head"><h2>$50 covers the parts at scale, but not duty and shipping</h2><p>Parts for a Street Reel come to {{parts_bulk}} when buying for 1,000. Import duty and shipping bring it to {{bulk}}.</p></div>
+<div style="padding-top:26px"><div id="cost-stack"></div></div><ul id="cost-key"></ul><p class="note" style="margin-top:-18px">Dollar amounts beside the names are per bot when buying for 1,000. About {{seen}} of the 1,000-unit total comes from prices I found online. The rest is my estimate, so get quotes before you budget.</p>
+<div class="two"><div class="head"><h3>What a $50,000 budget buys</h3><ul class="plain"><li>{{g_bot}} per bot, plus {{g_spares}} of spare parts and a {{g_charger}} charger.</li><li>{{g_station}} per bot for its share of a {{station}} drop-off station, with ten bots per station.</li><li>That is {{g_all}} per working bot, or about <strong>{{bots}} bots</strong>. Volunteers do the assembly. Labor, permits and insurance are extra.</li></ul></div>
+<div class="head"><h3>Can it get under $50?</h3><p>The plow already does, at {{plow_bulk}}, but it only pushes litter around. For the reel, the best savings are motors bought direct from a factory, one custom circuit board in place of five modules, and local sheet plastic. I would not cut the camera, the stop button or the battery protection.</p></div></div>
+<details><summary>Full parts list for Street Reel</summary><div class="scroll"><table id="bom"></table></div></details><details><summary>Cost of the other designs</summary><table id="all-cost"></table></details></div></section>
+
+<section class="band white" id="hazards"><div class="in"><div class="head"><h2>It goes for needles and glass, and gets a little over half</h2><p>Needles and glass are part of the job. Alone on the ground, Street Reel picked up {{haz1}} of needles and glass shards. Mixed in with other litter, it did worse.</p></div>
+<div class="scroll"><table><thead><tr><th>In mixed litter, one pass</th><th>Needles</th><th>Glass shards</th></tr></thead><tbody><tr><td>Sidewalk</td><td>{{needle_walk}}</td><td>{{glass_walk}}</td></tr><tr><td>Park, front wheels moved back</td><td>{{needle_park}}</td><td>{{glass_park}}</td></tr></tbody></table></div>
+<div class="two"><div class="head"><h3>Built in so far</h3><ul class="plain"><li>Covered pickup and a bin that empties with no hands.</li><li>A belt that slips before the pickup can crush something.</li><li>A red stop button, a tall flag, and a sensor meant to stop the bot when someone is close. The code that reads the sensor is not written yet, so the firmware keeps the motors off.</li></ul></div>
+<div class="warn"><h3>Before it meets the public</h3><p>Treat every load as if it contains a needle. Use tongs, thick gloves and a sharps container at the station. California requires full sharps containers to be sealed, labeled and collected within 30 days.</p><p>The flaps move at about 1 meter per second near the ground. Someone qualified should review pinch points, batteries and behavior around children and dogs before any trial outdoors.</p></div></div></div></section>
+
+<section class="band" id="city"><div class="in"><div class="head"><h2>Why San Jose is a good test</h2><p>The city already spends heavily on litter, and the bots would add to that work between cleanups.</p></div>
+<ul class="points"><li><b class="big">14 million lb</b><p>of trash removed from public property in a year, reported August 2025.</p></li><li><b class="big">88%</b><p>of litter pieces in a national count were 4 inches or smaller. Small pieces are slow for people and right for a small bot.</p></li><li><b class="big">Once a month</b><p>is how often residential streets are swept. Sidewalks are left to the property owner next door.</p></li></ul>
+<div class="two"><div class="head"><h3>Where bots fit</h3><ul class="plain"><li><strong>Good fit:</strong> business-district sidewalks, bus stops, school edges, paved park paths. Small litter comes back every day.</li><li><strong>Later:</strong> open lawns, planted strips, steep or broken sidewalk.</li><li><strong>Poor fit:</strong> illegal dumping, creeks and encampments. The loads are too big, and people live there.</li></ul></div>
+<div class="head"><h3>You need permission first</h3><ul class="plain"><li><strong>Sidewalks:</strong> the council approved rules and a one-year pilot for delivery robots in September 2026, with permits and a 5 mph limit. I could not tell whether a trash bot qualifies. Ask the city.</li><li><strong>Parks:</strong> city code keeps vehicles on roads and off lawns, so a park trial needs written approval.</li></ul></div></div></div></section>
+
+<section class="band white" id="next"><div class="in"><div class="head"><h2>What to do next</h2></div>
+<ol class="points"><li><h3>Test the pickup by hand</h3><p>Print and build only the reel and scoop, push it along a real sidewalk with real clean litter, and compare with the scores here. Stop if it gets less than half.</p></li>
+<li><h3>Build two whole bots</h3><p>About {{two}} in parts. Run them on private pavement with someone holding the stop button. Measure battery life, jams and water damage.</p></li>
+<li><h3>Ask the city for a pilot</h3><p>One block, one station, ten bots, one month. Count litter before and after. That count is what the city or a funder will want.</p></li></ol>
+<div class="two"><div class="head"><h3>What the simulation leaves out</h3><ul class="plain"><li>Wet leaves, mud, gum, tall grass, string and long hair.</li><li>Bags are stiff shapes here. Real ones flap and wrap around things.</li><li>Rain, theft, vandalism and people in the way.</li><li>The litter mix is my own guess at a typical street, guided by a national count.</li></ul></div>
+<div class="head"><h3>What is in the repo</h3><ul class="plain"><li><code>cad/</code> models and the code that draws them</li><li><code>sim/</code> and <code>trashbots/</code> the simulator and tests</li><li><code>bom/</code> parts lists with price sources</li><li><code>firmware/</code> a first sketch, never run on a real board</li><li><code>docs/</code> design study, build guide and test plan</li></ul></div></div>
+<details><summary>Sources</summary><ul class="src">{{sources}}</ul></details></div></section>
+</main><footer class="band"><div class="in"><p>Simulated with MuJoCo and drawn with CadQuery. All prices in US dollars, checked December 2026.</p></div></footer>
+<div id="tip" hidden></div>
+<script>/*DATA*/</script><script>/*APP*/</script></body></html>
+<!--
+Third-party material embedded in report/index.html
+
+== Fonts: Inter and Space Grotesk ==
+
+Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)
+Copyright 2020 The Space Grotesk Project Authors (https://github.com/floriankarsten/space-grotesk)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+== three.js ==
+
+The MIT License
+
+Copyright (c) 2010-2025 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+-->

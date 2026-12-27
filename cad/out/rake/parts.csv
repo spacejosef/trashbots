@@ -1,0 +1,39 @@
+part,quantity,how it is made,x mm,y mm,z mm,volume cm3
+side_panel,2,sheet,575,5,250,508.1
+trapdoor_floor,1,sheet,229,296,4,271.1
+trapdoor_latch,1,print,14,40,26,3.7
+bulkhead,1,sheet,4,300,222,266.4
+tail,1,sheet,4,300,222,266.4
+dry_box_floor,1,sheet,92,300,4,110.4
+dry_box_lid,1,sheet,100,308,4,123.2
+hopper_lid,1,clear sheet,292,300,2,175.4
+corner_bracket,8,print,24,24,24,3.5
+drive_motor,2,bought,25,70,25,28.6
+motor_mount,3,print,47,26,37,30.7
+wheel,2,print,96,24,96,54.8
+tire,2,cut from inner tube,100,24,100,14.8
+skid_wheel_fork,2,print,34,30,81,11.7
+front_wheel,2,print,50,16,50,30.9
+battery_3x18650,1,bought,56,65,18,51.9
+battery_tray,1,print,66,74,24,31.5
+driver_board,1,bought,46,34,5,2.8
+stop_button,1,bought,28,28,18,9.2
+rotor_pipe,1,bought,22,294,22,48.1
+rotor_axle,1,bought,8,344,8,17.3
+flap_collar,3,print,44,10,38,5.0
+tine_row,3,print + spring wire,8,280,110,30.8
+trough,1,bent sheet,53,300,40,57.7
+lip,1,vinyl or rubber sheet,36,300,3,12.7
+hood,1,clear sheet,170,300,89,62.4
+bearing_block,2,print,44,9,44,13.7
+608_bearing,2,bought,22,7,22,2.3
+reel_pulley,1,print,72,8,72,30.0
+motor_pulley,1,print,36,8,36,7.0
+pickup_motor,1,bought,25,70,25,28.6
+round_belt,1,bought,159,3,76,2.9
+mast,1,bought,16,16,76,6.7
+mast_foot,1,print,44,44,30,15.6
+camera_head,1,print,39,36,48,16.1
+esp32_camera_board,1,bought,8,27,40,3.5
+flag_pole,1,bought,4,4,700,8.8
+flag,1,bought,190,1,130,9.9

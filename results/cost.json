@@ -1,0 +1,953 @@
+{
+ "designs": {
+  "reel": {
+   "rows": [
+    [
+     "ESP32-CAM board, camera, USB base",
+     1,
+     11.0,
+     5.0,
+     "seen: https://www.espboards.dev/blog/esp32-camera-modules-compared/",
+     "seen: https://www.espboards.dev/blog/esp32-camera-modules-compared/"
+    ],
+    [
+     "Drive gearmotor with encoder, 12 V",
+     2,
+     9.34,
+     6.96,
+     "seen: https://www.aliexpress.com/w/wholesale-jga25-370-motor.html",
+     "seen: https://www.aliexpress.com/w/wholesale-jga25-370-motor.html"
+    ],
+    [
+     "MPU6050 motion sensor",
+     1,
+     2.0,
+     1.2,
+     "seen: https://raw.githubusercontent.com/LevinTamir/MARPY/main/docs/bom.md",
+     "estimate"
+    ],
+    [
+     "Pin expander board (the camera uses up the ESP32's pins)",
+     1,
+     2.0,
+     0.7,
+     "estimate",
+     "estimate"
+    ],
+    [
+     "VL53L0X distance sensor",
+     1,
+     3.8,
+     1.6,
+     "seen: eBay listing 294089704191",
+     "estimate"
+    ],
+    [
+     "18650 cell, 2,500 mAh",
+     3,
+     9.0,
+     7.8,
+     "seen: ufinebattery 18650 price guide",
+     "seen: ufinebattery 18650 price guide"
+    ],
+    [
+     "Battery holder and 3-cell protection board",
+     1,
+     5.0,
+     2.0,
+     "seen: https://raw.githubusercontent.com/LevinTamir/MARPY/main/docs/bom.md",
+     "estimate"
+    ],
+    [
+     "Step-down converter",
+     1,
+     2.0,
+     0.6,
+     "seen: https://raw.githubusercontent.com/LevinTamir/MARPY/main/docs/bom.md",
+     "estimate"
+    ],
+    [
+     "Stop button, switch, fuse",
+     1,
+     3.0,
+     1.5,
+     "estimate",
+     "estimate"
+    ],
+    [
+     "Camera mast and flag",
+     1,
+     3.0,
+     1.2,
+     "estimate",
+     "estimate"
+    ],
+    [
+     "Inner tube for tires",
+     1,
+     0.5,
+     0.3,
+     "estimate",
+     "estimate"
+    ],
+    [
+     "Screws, wire, connectors",
+     1,
+     4.0,
+     2.0,
+     "estimate",
+     "estimate"
+    ],
+    [
+     "TB6612 motor driver",
+     2,
+     7.84,
+     3.0,
+     "seen: eBay listing 275350192904",
+     "estimate"
+    ],
+    [
+     "Pickup gearmotor with encoder, 12 V",
+     1,
+     4.67,
+     3.48,
+     "seen: https://www.aliexpress.com/w/wholesale-jga25-370-motor.html",
+     "seen: https://www.aliexpress.com/w/wholesale-jga25-370-motor.html"
+    ],
+    [
+     "Clear plastic for lid and hood",
+     1,
+     2.0,
+     1.0,
+     "estimate",
+     "estimate"
+    ],
+    [
+     "Vinyl for flaps and lip",
+     1,
+     2.0,
+     0.8,
+     "estimate",
+     "estimate"
+    ],
+    [
+     "8 mm steel rod",
+     1,
+     2.0,
+     1.0,
+     "estimate",
+     "estimate"
+    ],
+    [
+     "608 bearing",
+     2,
+     1.0,
+     0.4,
+     "estimate",
+     "estimate"
+    ],
+    [
+     "Round belt",
+     1,
+     1.5,
+     0.5,
+     "estimate",
+     "estimate"
+    ],
+    [
+     "Corrugated plastic sheet, 0.76 m2 with offcuts",
+     1,
+     8.45,
+     3.79,
+     "seen: Home Depot item 202489118 ($33.10 per 4x8 ft sheet in a 10 pack)",
+     "estimate"
+    ],
+    [
+     "PETG filament, 365 g",
+     1,
+     4.74,
+     2.19,
+     "estimate",
+     "estimate"
+    ],
+    [
+     "Import duty on electronics, 25%",
+     1,
+     16.54,
+     9.19,
+     "seen: https://china-electronics.com/shipping/us-customs-duties/ (middle of range)",
+     "same"
+    ],
+    [
+     "Shipping, per bot",
+     1,
+     10.0,
+     2.0,
+     "estimate",
+     "estimate"
+    ]
+   ],
+   "parts_one": 88.84035248451178,
+   "parts_bulk": 47.01890965,
+   "one": 115.37785248451179,
+   "bulk": 58.20390965,
+   "bulk_share_seen": 0.3992858923008792,
+   "sheet_m2": 0.75790625,
+   "filament_kg": 0.3648964
+  },
+  "rake": {
+   "rows": [
+    [
+     "ESP32-CAM board, camera, USB base",
+     1,
+     11.0,
+     5.0,
+     "seen: https://www.espboards.dev/blog/esp32-camera-modules-compared/",
+     "seen: https://www.espboards.dev/blog/esp32-camera-modules-compared/"
+    ],
+    [
+     "Drive gearmotor with encoder, 12 V",
+     2,
+     9.34,
+     6.96,
+     "seen: https://www.aliexpress.com/w/wholesale-jga25-370-motor.html",
+     "seen: https://www.aliexpress.com/w/wholesale-jga25-370-motor.html"
+    ],
+    [
+     "MPU6050 motion sensor",
+     1,
+     2.0,
+     1.2,
+     "seen: https://raw.githubusercontent.com/LevinTamir/MARPY/main/docs/bom.md",
+     "estimate"
+    ],
+    [
+     "Pin expander board (the camera uses up the ESP32's pins)",
+     1,
+     2.0,
+     0.7,
+     "estimate",
+     "estimate"
+    ],
+    [
+     "VL53L0X distance sensor",
+     1,
+     3.8,
+     1.6,
+     "seen: eBay listing 294089704191",
+     "estimate"
+    ],
+    [
+     "18650 cell, 2,500 mAh",
+     3,
+     9.0,
+     7.8,
+     "seen: ufinebattery 18650 price guide",
+     "seen: ufinebattery 18650 price guide"
+    ],
+    [
+     "Battery holder and 3-cell protection board",
+     1,
+     5.0,
+     2.0,
+     "seen: https://raw.githubusercontent.com/LevinTamir/MARPY/main/docs/bom.md",
+     "estimate"
+    ],
+    [
+     "Step-down converter",
+     1,
+     2.0,
+     0.6,
+     "seen: https://raw.githubusercontent.com/LevinTamir/MARPY/main/docs/bom.md",
+     "estimate"
+    ],
+    [
+     "Stop button, switch, fuse",
+     1,
+     3.0,
+     1.5,
+     "estimate",
+     "estimate"
+    ],
+    [
+     "Camera mast and flag",
+     1,
+     3.0,
+     1.2,
+     "estimate",
+     "estimate"
+    ],
+    [
+     "Inner tube for tires",
+     1,
+     0.5,
+     0.3,
+     "estimate",
+     "estimate"
+    ],
+    [
+     "Screws, wire, connectors",
+     1,
+     4.0,
+     2.0,
+     "estimate",
+     "estimate"
+    ],
+    [
+     "TB6612 motor driver",
+     2,
+     7.84,
+     3.0,
+     "seen: eBay listing 275350192904",
+     "estimate"
+    ],
+    [
+     "Pickup gearmotor with encoder, 12 V",
+     1,
+     4.67,
+     3.48,
+     "seen: https://www.aliexpress.com/w/wholesale-jga25-370-motor.html",
+     "seen: https://www.aliexpress.com/w/wholesale-jga25-370-motor.html"
+    ],
+    [
+     "Clear plastic for lid and hood",
+     1,
+     2.0,
+     1.0,
+     "estimate",
+     "estimate"
+    ],
+    [
+     "Vinyl for flaps and lip",
+     1,
+     2.0,
+     0.8,
+     "estimate",
+     "estimate"
+    ],
+    [
+     "8 mm steel rod",
+     1,
+     2.0,
+     1.0,
+     "estimate",
+     "estimate"
+    ],
+    [
+     "608 bearing",
+     2,
+     1.0,
+     0.4,
+     "estimate",
+     "estimate"
+    ],
+    [
+     "Round belt",
+     1,
+     1.5,
+     0.5,
+     "estimate",
+     "estimate"
+    ],
+    [
+     "Spring wire tines",
+     1,
+     4.0,
+     1.5,
+     "estimate",
+     "estimate"
+    ],
+    [
+     "Corrugated plastic sheet, 0.66 m2 with offcuts",
+     1,
+     7.35,
+     3.3,
+     "seen: Home Depot item 202489118 ($33.10 per 4x8 ft sheet in a 10 pack)",
+     "estimate"
+    ],
+    [
+     "PETG filament, 387 g",
+     1,
+     5.03,
+     2.32,
+     "estimate",
+     "estimate"
+    ],
+    [
+     "Import duty on electronics, 25%",
+     1,
+     16.54,
+     9.19,
+     "seen: https://china-electronics.com/shipping/us-customs-duties/ (middle of range)",
+     "same"
+    ],
+    [
+     "Shipping, per bot",
+     1,
+     10.0,
+     2.0,
+     "estimate",
+     "estimate"
+    ]
+   ],
+   "parts_one": 92.03043070909091,
+   "parts_bulk": 48.1592001,
+   "one": 118.56793070909092,
+   "bulk": 59.3442001,
+   "bulk_share_seen": 0.3916136700947799,
+   "sheet_m2": 0.6598125,
+   "filament_kg": 0.3866896000000001
+  },
+  "paddle": {
+   "rows": [
+    [
+     "ESP32-CAM board, camera, USB base",
+     1,
+     11.0,
+     5.0,
+     "seen: https://www.espboards.dev/blog/esp32-camera-modules-compared/",
+     "seen: https://www.espboards.dev/blog/esp32-camera-modules-compared/"
+    ],
+    [
+     "Drive gearmotor with encoder, 12 V",
+     2,
+     9.34,
+     6.96,
+     "seen: https://www.aliexpress.com/w/wholesale-jga25-370-motor.html",
+     "seen: https://www.aliexpress.com/w/wholesale-jga25-370-motor.html"
+    ],
+    [
+     "MPU6050 motion sensor",
+     1,
+     2.0,
+     1.2,
+     "seen: https://raw.githubusercontent.com/LevinTamir/MARPY/main/docs/bom.md",
+     "estimate"
+    ],
+    [
+     "Pin expander board (the camera uses up the ESP32's pins)",
+     1,
+     2.0,
+     0.7,
+     "estimate",
+     "estimate"
+    ],
+    [
+     "VL53L0X distance sensor",
+     1,
+     3.8,
+     1.6,
+     "seen: eBay listing 294089704191",
+     "estimate"
+    ],
+    [
+     "18650 cell, 2,500 mAh",
+     3,
+     9.0,
+     7.8,
+     "seen: ufinebattery 18650 price guide",
+     "seen: ufinebattery 18650 price guide"
+    ],
+    [
+     "Battery holder and 3-cell protection board",
+     1,
+     5.0,
+     2.0,
+     "seen: https://raw.githubusercontent.com/LevinTamir/MARPY/main/docs/bom.md",
+     "estimate"
+    ],
+    [
+     "Step-down converter",
+     1,
+     2.0,
+     0.6,
+     "seen: https://raw.githubusercontent.com/LevinTamir/MARPY/main/docs/bom.md",
+     "estimate"
+    ],
+    [
+     "Stop button, switch, fuse",
+     1,
+     3.0,
+     1.5,
+     "estimate",
+     "estimate"
+    ],
+    [
+     "Camera mast and flag",
+     1,
+     3.0,
+     1.2,
+     "estimate",
+     "estimate"
+    ],
+    [
+     "Inner tube for tires",
+     1,
+     0.5,
+     0.3,
+     "estimate",
+     "estimate"
+    ],
+    [
+     "Screws, wire, connectors",
+     1,
+     4.0,
+     2.0,
+     "estimate",
+     "estimate"
+    ],
+    [
+     "TB6612 motor driver",
+     2,
+     7.84,
+     3.0,
+     "seen: eBay listing 275350192904",
+     "estimate"
+    ],
+    [
+     "Pickup gearmotor with encoder, 12 V",
+     1,
+     4.67,
+     3.48,
+     "seen: https://www.aliexpress.com/w/wholesale-jga25-370-motor.html",
+     "seen: https://www.aliexpress.com/w/wholesale-jga25-370-motor.html"
+    ],
+    [
+     "Clear plastic for lid and hood",
+     1,
+     2.0,
+     1.0,
+     "estimate",
+     "estimate"
+    ],
+    [
+     "Vinyl for flaps and lip",
+     1,
+     2.0,
+     0.8,
+     "estimate",
+     "estimate"
+    ],
+    [
+     "8 mm steel rod",
+     1,
+     2.0,
+     1.0,
+     "estimate",
+     "estimate"
+    ],
+    [
+     "608 bearing",
+     2,
+     1.0,
+     0.4,
+     "estimate",
+     "estimate"
+    ],
+    [
+     "Round belt",
+     1,
+     1.5,
+     0.5,
+     "estimate",
+     "estimate"
+    ],
+    [
+     "Corrugated plastic sheet, 0.67 m2 with offcuts",
+     1,
+     7.43,
+     3.33,
+     "seen: Home Depot item 202489118 ($33.10 per 4x8 ft sheet in a 10 pack)",
+     "estimate"
+    ],
+    [
+     "PETG filament, 322 g",
+     1,
+     4.18,
+     1.93,
+     "estimate",
+     "estimate"
+    ],
+    [
+     "Import duty on electronics, 25%",
+     1,
+     16.54,
+     9.19,
+     "seen: https://china-electronics.com/shipping/us-customs-duties/ (middle of range)",
+     "same"
+    ],
+    [
+     "Shipping, per bot",
+     1,
+     10.0,
+     2.0,
+     "estimate",
+     "estimate"
+    ]
+   ],
+   "parts_one": 87.25914388063973,
+   "parts_bulk": 46.3022423,
+   "one": 113.79664388063973,
+   "bulk": 57.4872423,
+   "bulk_share_seen": 0.40426360824060614,
+   "sheet_m2": 0.666625,
+   "filament_kg": 0.32151955000000004
+  },
+  "clam": {
+   "rows": [
+    [
+     "ESP32-CAM board, camera, USB base",
+     1,
+     11.0,
+     5.0,
+     "seen: https://www.espboards.dev/blog/esp32-camera-modules-compared/",
+     "seen: https://www.espboards.dev/blog/esp32-camera-modules-compared/"
+    ],
+    [
+     "Drive gearmotor with encoder, 12 V",
+     2,
+     9.34,
+     6.96,
+     "seen: https://www.aliexpress.com/w/wholesale-jga25-370-motor.html",
+     "seen: https://www.aliexpress.com/w/wholesale-jga25-370-motor.html"
+    ],
+    [
+     "MPU6050 motion sensor",
+     1,
+     2.0,
+     1.2,
+     "seen: https://raw.githubusercontent.com/LevinTamir/MARPY/main/docs/bom.md",
+     "estimate"
+    ],
+    [
+     "Pin expander board (the camera uses up the ESP32's pins)",
+     1,
+     2.0,
+     0.7,
+     "estimate",
+     "estimate"
+    ],
+    [
+     "VL53L0X distance sensor",
+     1,
+     3.8,
+     1.6,
+     "seen: eBay listing 294089704191",
+     "estimate"
+    ],
+    [
+     "18650 cell, 2,500 mAh",
+     3,
+     9.0,
+     7.8,
+     "seen: ufinebattery 18650 price guide",
+     "seen: ufinebattery 18650 price guide"
+    ],
+    [
+     "Battery holder and 3-cell protection board",
+     1,
+     5.0,
+     2.0,
+     "seen: https://raw.githubusercontent.com/LevinTamir/MARPY/main/docs/bom.md",
+     "estimate"
+    ],
+    [
+     "Step-down converter",
+     1,
+     2.0,
+     0.6,
+     "seen: https://raw.githubusercontent.com/LevinTamir/MARPY/main/docs/bom.md",
+     "estimate"
+    ],
+    [
+     "Stop button, switch, fuse",
+     1,
+     3.0,
+     1.5,
+     "estimate",
+     "estimate"
+    ],
+    [
+     "Camera mast and flag",
+     1,
+     3.0,
+     1.2,
+     "estimate",
+     "estimate"
+    ],
+    [
+     "Inner tube for tires",
+     1,
+     0.5,
+     0.3,
+     "estimate",
+     "estimate"
+    ],
+    [
+     "Screws, wire, connectors",
+     1,
+     4.0,
+     2.0,
+     "estimate",
+     "estimate"
+    ],
+    [
+     "TB6612 motor driver",
+     1,
+     3.92,
+     1.5,
+     "seen: eBay listing 275350192904",
+     "estimate"
+    ],
+    [
+     "MG996R servo",
+     2,
+     37.72,
+     9.0,
+     "seen: eBay listing 315650217080",
+     "estimate"
+    ],
+    [
+     "8 mm steel rod",
+     1,
+     2.0,
+     1.0,
+     "estimate",
+     "estimate"
+    ],
+    [
+     "Corrugated plastic sheet, 0.56 m2 with offcuts",
+     1,
+     6.23,
+     2.8,
+     "seen: Home Depot item 202489118 ($33.10 per 4x8 ft sheet in a 10 pack)",
+     "estimate"
+    ],
+    [
+     "PETG filament, 400 g",
+     1,
+     5.19,
+     2.4,
+     "estimate",
+     "estimate"
+    ],
+    [
+     "Import duty on electronics, 25%",
+     1,
+     23.2,
+     9.96,
+     "seen: https://china-electronics.com/shipping/us-customs-duties/ (middle of range)",
+     "same"
+    ],
+    [
+     "Shipping, per bot",
+     1,
+     10.0,
+     2.0,
+     "estimate",
+     "estimate"
+    ]
+   ],
+   "parts_one": 109.7088545016835,
+   "parts_bulk": 47.5544395,
+   "one": 142.9038545016835,
+   "bulk": 59.5194395,
+   "bulk_share_seen": 0.3319923736849034,
+   "sheet_m2": 0.5594374999999999,
+   "filament_kg": 0.399542
+  },
+  "plow": {
+   "rows": [
+    [
+     "ESP32-CAM board, camera, USB base",
+     1,
+     11.0,
+     5.0,
+     "seen: https://www.espboards.dev/blog/esp32-camera-modules-compared/",
+     "seen: https://www.espboards.dev/blog/esp32-camera-modules-compared/"
+    ],
+    [
+     "Drive gearmotor with encoder, 12 V",
+     2,
+     9.34,
+     6.96,
+     "seen: https://www.aliexpress.com/w/wholesale-jga25-370-motor.html",
+     "seen: https://www.aliexpress.com/w/wholesale-jga25-370-motor.html"
+    ],
+    [
+     "MPU6050 motion sensor",
+     1,
+     2.0,
+     1.2,
+     "seen: https://raw.githubusercontent.com/LevinTamir/MARPY/main/docs/bom.md",
+     "estimate"
+    ],
+    [
+     "Pin expander board (the camera uses up the ESP32's pins)",
+     1,
+     2.0,
+     0.7,
+     "estimate",
+     "estimate"
+    ],
+    [
+     "VL53L0X distance sensor",
+     1,
+     3.8,
+     1.6,
+     "seen: eBay listing 294089704191",
+     "estimate"
+    ],
+    [
+     "18650 cell, 2,500 mAh",
+     3,
+     9.0,
+     7.8,
+     "seen: ufinebattery 18650 price guide",
+     "seen: ufinebattery 18650 price guide"
+    ],
+    [
+     "Battery holder and 3-cell protection board",
+     1,
+     5.0,
+     2.0,
+     "seen: https://raw.githubusercontent.com/LevinTamir/MARPY/main/docs/bom.md",
+     "estimate"
+    ],
+    [
+     "Step-down converter",
+     1,
+     2.0,
+     0.6,
+     "seen: https://raw.githubusercontent.com/LevinTamir/MARPY/main/docs/bom.md",
+     "estimate"
+    ],
+    [
+     "Stop button, switch, fuse",
+     1,
+     3.0,
+     1.5,
+     "estimate",
+     "estimate"
+    ],
+    [
+     "Camera mast and flag",
+     1,
+     3.0,
+     1.2,
+     "estimate",
+     "estimate"
+    ],
+    [
+     "Inner tube for tires",
+     1,
+     0.5,
+     0.3,
+     "estimate",
+     "estimate"
+    ],
+    [
+     "Screws, wire, connectors",
+     1,
+     4.0,
+     2.0,
+     "estimate",
+     "estimate"
+    ],
+    [
+     "TB6612 motor driver",
+     1,
+     3.92,
+     1.5,
+     "seen: eBay listing 275350192904",
+     "estimate"
+    ],
+    [
+     "Vinyl for flaps and lip",
+     1,
+     2.0,
+     0.8,
+     "estimate",
+     "estimate"
+    ],
+    [
+     "Corrugated plastic sheet, 0.55 m2 with offcuts",
+     1,
+     6.11,
+     2.74,
+     "seen: Home Depot item 202489118 ($33.10 per 4x8 ft sheet in a 10 pack)",
+     "estimate"
+    ],
+    [
+     "PETG filament, 243 g",
+     1,
+     3.15,
+     1.46,
+     "estimate",
+     "estimate"
+    ],
+    [
+     "Import duty on electronics, 25%",
+     1,
+     13.77,
+     7.71,
+     "seen: https://china-electronics.com/shipping/us-customs-duties/ (middle of range)",
+     "same"
+    ],
+    [
+     "Shipping, per bot",
+     1,
+     10.0,
+     2.0,
+     "estimate",
+     "estimate"
+    ]
+   ],
+   "parts_one": 69.82608506026936,
+   "parts_bulk": 37.3578284,
+   "one": 93.59108506026936,
+   "bulk": 47.0728284,
+   "bulk_share_seen": 0.41977507346892295,
+   "sheet_m2": 0.548375,
+   "filament_kg": 0.24265890000000004
+  }
+ },
+ "station": 98.0,
+ "station_rows": [
+  [
+   "Exterior plywood, 12 mm, about 1 sheet",
+   1,
+   45.0
+  ],
+  [
+   "Tote with lid",
+   1,
+   12.0
+  ],
+  [
+   "Posts, screws, paint",
+   1,
+   18.0
+  ],
+  [
+   "Printed tag signs (30) for the route",
+   1,
+   15.0
+  ],
+  [
+   "Sharps container",
+   1,
+   8.0
+  ]
+ ],
+ "grant": {
+  "grant": 50000,
+  "bot": 58.20390965,
+  "spares": 5.8203909650000005,
+  "charger": 4.0,
+  "station_share": 9.8,
+  "all_in": 77.824300615,
+  "bots": 642,
+  "bots_per_station": 10
+ }
+}

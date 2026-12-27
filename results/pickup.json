@@ -1,0 +1,984 @@
+{
+ "trials_per_item": 60,
+ "surfaces": [
+  "smooth",
+  "worn sidewalk",
+  "bumpy park ground"
+ ],
+ "share": {
+  "cigarette butt": 0.2,
+  "wrapper": 0.2,
+  "paper scrap": 0.13,
+  "crumpled paper": 0.12,
+  "bottle cap": 0.09,
+  "drink can": 0.06,
+  "crushed can": 0.04,
+  "plastic bottle": 0.06,
+  "paper cup": 0.06,
+  "takeout bag": 0.04,
+  "syringe": 0.0,
+  "glass shard": 0.0
+ },
+ "designs": {
+  "reel": {
+   "items": {
+    "cigarette butt": 1.0,
+    "wrapper": 0.5333333333333333,
+    "paper scrap": 0.5333333333333333,
+    "crumpled paper": 1.0,
+    "bottle cap": 1.0,
+    "drink can": 0.9,
+    "crushed can": 0.55,
+    "plastic bottle": 0.8333333333333334,
+    "paper cup": 0.9166666666666666,
+    "takeout bag": 0.9333333333333333,
+    "syringe": 0.85,
+    "glass shard": 0.8
+   },
+   "range": {
+    "cigarette butt": [
+     0.939826069522067,
+     0.9999999999999998
+    ],
+    "wrapper": [
+     0.4089320867113511,
+     0.65372298459012
+    ],
+    "paper scrap": [
+     0.4089320867113511,
+     0.65372298459012
+    ],
+    "crumpled paper": [
+     0.939826069522067,
+     0.9999999999999998
+    ],
+    "bottle cap": [
+     0.939826069522067,
+     0.9999999999999998
+    ],
+    "drink can": [
+     0.7985030550748896,
+     0.9533578005427641
+    ],
+    "crushed can": [
+     0.424917145489815,
+     0.6690654614623919
+    ],
+    "plastic bottle": [
+     0.7196814850279218,
+     0.9068692279867896
+    ],
+    "paper cup": [
+     0.8193083153188752,
+     0.963880075949514
+    ],
+    "takeout bag": [
+     0.8407442010623228,
+     0.9737717258568019
+    ],
+    "syringe": [
+     0.7388517410884039,
+     0.9190265075770431
+    ],
+    "glass shard": [
+     0.6821795390818299,
+     0.8817161026314104
+    ]
+   },
+   "by_surface": {
+    "smooth": {
+     "cigarette butt": 1.0,
+     "wrapper": 0.2,
+     "paper scrap": 0.5,
+     "crumpled paper": 1.0,
+     "bottle cap": 1.0,
+     "drink can": 0.95,
+     "crushed can": 0.15,
+     "plastic bottle": 0.85,
+     "paper cup": 0.9,
+     "takeout bag": 1.0,
+     "syringe": 0.85,
+     "glass shard": 0.9
+    },
+    "worn sidewalk": {
+     "cigarette butt": 1.0,
+     "wrapper": 0.6,
+     "paper scrap": 0.5,
+     "crumpled paper": 1.0,
+     "bottle cap": 1.0,
+     "drink can": 0.9,
+     "crushed can": 0.55,
+     "plastic bottle": 0.9,
+     "paper cup": 0.9,
+     "takeout bag": 0.85,
+     "syringe": 0.9,
+     "glass shard": 0.95
+    },
+    "bumpy park ground": {
+     "cigarette butt": 1.0,
+     "wrapper": 0.8,
+     "paper scrap": 0.6,
+     "crumpled paper": 1.0,
+     "bottle cap": 1.0,
+     "drink can": 0.85,
+     "crushed can": 0.95,
+     "plastic bottle": 0.75,
+     "paper cup": 0.95,
+     "takeout bag": 0.95,
+     "syringe": 0.8,
+     "glass shard": 0.55
+    }
+   },
+   "mix": 0.8043333333333333,
+   "mix_by_surface": {
+    "smooth": 0.723,
+    "worn sidewalk": 0.8130000000000001,
+    "bumpy park ground": 0.877
+   },
+   "hazard": 0.825,
+   "jams_per_100": 17.22222222222222,
+   "joules_per_trial": 0.694507645085796,
+   "sim_failures": 0
+  },
+  "rake": {
+   "items": {
+    "cigarette butt": 0.9333333333333333,
+    "wrapper": 0.45,
+    "paper scrap": 0.6166666666666667,
+    "crumpled paper": 1.0,
+    "bottle cap": 1.0,
+    "drink can": 0.9,
+    "crushed can": 0.8833333333333333,
+    "plastic bottle": 0.8166666666666667,
+    "paper cup": 0.4,
+    "takeout bag": 1.0,
+    "syringe": 0.8333333333333334,
+    "glass shard": 0.75
+   },
+   "range": {
+    "cigarette butt": [
+     0.8407442010623228,
+     0.9737717258568019
+    ],
+    "wrapper": [
+     0.3309345385376083,
+     0.575082854510185
+    ],
+    "paper scrap": [
+     0.4901736454040314,
+     0.7291191041511176
+    ],
+    "crumpled paper": [
+     0.939826069522067,
+     0.9999999999999998
+    ],
+    "bottle cap": [
+     0.939826069522067,
+     0.9999999999999998
+    ],
+    "drink can": [
+     0.7985030550748896,
+     0.9533578005427641
+    ],
+    "crushed can": [
+     0.7782097940014185,
+     0.9423235259654994
+    ],
+    "plastic bottle": [
+     0.7008000677353371,
+     0.8944231096286387
+    ],
+    "paper cup": [
+     0.28569303003765506,
+     0.5263417560579315
+    ],
+    "takeout bag": [
+     0.939826069522067,
+     0.9999999999999998
+    ],
+    "syringe": [
+     0.7196814850279218,
+     0.9068692279867896
+    ],
+    "glass shard": [
+     0.627676890545152,
+     0.8422361442158816
+    ]
+   },
+   "by_surface": {
+    "smooth": {
+     "cigarette butt": 0.9,
+     "wrapper": 0.3,
+     "paper scrap": 0.7,
+     "crumpled paper": 1.0,
+     "bottle cap": 1.0,
+     "drink can": 0.95,
+     "crushed can": 0.85,
+     "plastic bottle": 0.9,
+     "paper cup": 0.2,
+     "takeout bag": 1.0,
+     "syringe": 0.75,
+     "glass shard": 0.9
+    },
+    "worn sidewalk": {
+     "cigarette butt": 1.0,
+     "wrapper": 0.4,
+     "paper scrap": 0.7,
+     "crumpled paper": 1.0,
+     "bottle cap": 1.0,
+     "drink can": 0.75,
+     "crushed can": 0.8,
+     "plastic bottle": 0.85,
+     "paper cup": 0.4,
+     "takeout bag": 1.0,
+     "syringe": 0.95,
+     "glass shard": 0.95
+    },
+    "bumpy park ground": {
+     "cigarette butt": 0.9,
+     "wrapper": 0.65,
+     "paper scrap": 0.45,
+     "crumpled paper": 1.0,
+     "bottle cap": 1.0,
+     "drink can": 1.0,
+     "crushed can": 1.0,
+     "plastic bottle": 0.7,
+     "paper cup": 0.6,
+     "takeout bag": 1.0,
+     "syringe": 0.8,
+     "glass shard": 0.4
+    }
+   },
+   "mix": 0.7691666666666667,
+   "mix_by_surface": {
+    "smooth": 0.738,
+    "worn sidewalk": 0.773,
+    "bumpy park ground": 0.7965
+   },
+   "hazard": 0.7916666666666667,
+   "jams_per_100": 44.02777777777778,
+   "joules_per_trial": 2.0027828376754657,
+   "sim_failures": 0
+  },
+  "paddle": {
+   "items": {
+    "cigarette butt": 0.9666666666666667,
+    "wrapper": 0.5833333333333334,
+    "paper scrap": 0.4666666666666667,
+    "crumpled paper": 1.0,
+    "bottle cap": 0.9666666666666667,
+    "drink can": 0.7166666666666667,
+    "crushed can": 0.4166666666666667,
+    "plastic bottle": 0.7666666666666667,
+    "paper cup": 0.31666666666666665,
+    "takeout bag": 1.0,
+    "syringe": 0.7833333333333333,
+    "glass shard": 0.65
+   },
+   "range": {
+    "cigarette butt": [
+     0.8863601247107462,
+     0.9908108735098499
+    ],
+    "wrapper": [
+     0.4572785431323962,
+     0.6993591351212818
+    ],
+    "paper scrap": [
+     0.34627701540988,
+     0.5910679132886489
+    ],
+    "crumpled paper": [
+     0.939826069522067,
+     0.9999999999999998
+    ],
+    "bottle cap": [
+     0.8863601247107462,
+     0.9908108735098499
+    ],
+    "drink can": [
+     0.5923247495026484,
+     0.8149332139569141
+    ],
+    "crushed can": [
+     0.30064086487871833,
+     0.5427214568676039
+    ],
+    "plastic bottle": [
+     0.6456348865960799,
+     0.8556056838156892
+    ],
+    "paper cup": [
+     0.2130570584117433,
+     0.4423400494301654
+    ],
+    "takeout bag": [
+     0.939826069522067,
+     0.9999999999999998
+    ],
+    "syringe": [
+     0.6637973165265748,
+     0.8687707895359299
+    ],
+    "glass shard": [
+     0.5236238380947751,
+     0.7583239827618451
+    ]
+   },
+   "by_surface": {
+    "smooth": {
+     "cigarette butt": 1.0,
+     "wrapper": 0.5,
+     "paper scrap": 0.5,
+     "crumpled paper": 1.0,
+     "bottle cap": 1.0,
+     "drink can": 0.65,
+     "crushed can": 0.2,
+     "plastic bottle": 0.8,
+     "paper cup": 0.2,
+     "takeout bag": 1.0,
+     "syringe": 0.85,
+     "glass shard": 0.85
+    },
+    "worn sidewalk": {
+     "cigarette butt": 0.95,
+     "wrapper": 0.55,
+     "paper scrap": 0.55,
+     "crumpled paper": 1.0,
+     "bottle cap": 0.95,
+     "drink can": 0.65,
+     "crushed can": 0.35,
+     "plastic bottle": 0.85,
+     "paper cup": 0.25,
+     "takeout bag": 1.0,
+     "syringe": 0.8,
+     "glass shard": 0.9
+    },
+    "bumpy park ground": {
+     "cigarette butt": 0.95,
+     "wrapper": 0.7,
+     "paper scrap": 0.35,
+     "crumpled paper": 1.0,
+     "bottle cap": 0.95,
+     "drink can": 0.85,
+     "crushed can": 0.7,
+     "plastic bottle": 0.65,
+     "paper cup": 0.5,
+     "takeout bag": 1.0,
+     "syringe": 0.7,
+     "glass shard": 0.2
+    }
+   },
+   "mix": 0.7423333333333334,
+   "mix_by_surface": {
+    "smooth": 0.722,
+    "worn sidewalk": 0.736,
+    "bumpy park ground": 0.769
+   },
+   "hazard": 0.7166666666666667,
+   "jams_per_100": 47.916666666666664,
+   "joules_per_trial": 3.0067361752973216,
+   "sim_failures": 0
+  },
+  "clam": {
+   "items": {
+    "cigarette butt": 1.0,
+    "wrapper": 0.6333333333333333,
+    "paper scrap": 0.85,
+    "crumpled paper": 1.0,
+    "bottle cap": 0.9666666666666667,
+    "drink can": 0.7833333333333333,
+    "crushed can": 0.9833333333333333,
+    "plastic bottle": 0.48333333333333334,
+    "paper cup": 0.8,
+    "takeout bag": 0.4,
+    "syringe": 0.8,
+    "glass shard": 0.8833333333333333
+   },
+   "range": {
+    "cigarette butt": [
+     0.939826069522067,
+     0.9999999999999998
+    ],
+    "wrapper": [
+     0.5068276736679672,
+     0.7437926115379172
+    ],
+    "paper scrap": [
+     0.7388517410884039,
+     0.9190265075770431
+    ],
+    "crumpled paper": [
+     0.939826069522067,
+     0.9999999999999998
+    ],
+    "bottle cap": [
+     0.8863601247107462,
+     0.9908108735098499
+    ],
+    "drink can": [
+     0.6637973165265748,
+     0.8687707895359299
+    ],
+    "crushed can": [
+     0.911446617732205,
+     0.9970519161391264
+    ],
+    "plastic bottle": [
+     0.3617484128577001,
+     0.6069240514915643
+    ],
+    "paper cup": [
+     0.6821795390818299,
+     0.8817161026314104
+    ],
+    "takeout bag": [
+     0.28569303003765506,
+     0.5263417560579315
+    ],
+    "syringe": [
+     0.6821795390818299,
+     0.8817161026314104
+    ],
+    "glass shard": [
+     0.7782097940014185,
+     0.9423235259654994
+    ]
+   },
+   "by_surface": {
+    "smooth": {
+     "cigarette butt": 1.0,
+     "wrapper": 0.35,
+     "paper scrap": 0.85,
+     "crumpled paper": 1.0,
+     "bottle cap": 1.0,
+     "drink can": 0.85,
+     "crushed can": 0.95,
+     "plastic bottle": 0.8,
+     "paper cup": 0.8,
+     "takeout bag": 0.4,
+     "syringe": 0.9,
+     "glass shard": 0.9
+    },
+    "worn sidewalk": {
+     "cigarette butt": 1.0,
+     "wrapper": 0.8,
+     "paper scrap": 0.8,
+     "crumpled paper": 1.0,
+     "bottle cap": 1.0,
+     "drink can": 0.8,
+     "crushed can": 1.0,
+     "plastic bottle": 0.3,
+     "paper cup": 1.0,
+     "takeout bag": 0.4,
+     "syringe": 0.9,
+     "glass shard": 0.95
+    },
+    "bumpy park ground": {
+     "cigarette butt": 1.0,
+     "wrapper": 0.75,
+     "paper scrap": 0.9,
+     "crumpled paper": 1.0,
+     "bottle cap": 0.9,
+     "drink can": 0.7,
+     "crushed can": 1.0,
+     "plastic bottle": 0.35,
+     "paper cup": 0.6,
+     "takeout bag": 0.4,
+     "syringe": 0.6,
+     "glass shard": 0.8
+    }
+   },
+   "mix": 0.8235,
+   "mix_by_surface": {
+    "smooth": 0.7915,
+    "worn sidewalk": 0.8560000000000001,
+    "bumpy park ground": 0.8230000000000001
+   },
+   "hazard": 0.8416666666666667,
+   "jams_per_100": 0.0,
+   "joules_per_trial": 0.0,
+   "sim_failures": 0
+  },
+  "plow": {
+   "items": {
+    "cigarette butt": 0.6333333333333333,
+    "wrapper": 0.45,
+    "paper scrap": 0.35,
+    "crumpled paper": 0.8,
+    "bottle cap": 0.7833333333333333,
+    "drink can": 0.8,
+    "crushed can": 0.8,
+    "plastic bottle": 0.45,
+    "paper cup": 0.7833333333333333,
+    "takeout bag": 0.8166666666666667,
+    "syringe": 0.6333333333333333,
+    "glass shard": 0.5
+   },
+   "range": {
+    "cigarette butt": [
+     0.5068276736679672,
+     0.7437926115379172
+    ],
+    "wrapper": [
+     0.3309345385376083,
+     0.575082854510185
+    ],
+    "paper scrap": [
+     0.24167601723815485,
+     0.47637616190522497
+    ],
+    "crumpled paper": [
+     0.6821795390818299,
+     0.8817161026314104
+    ],
+    "bottle cap": [
+     0.6637973165265748,
+     0.8687707895359299
+    ],
+    "drink can": [
+     0.6821795390818299,
+     0.8817161026314104
+    ],
+    "crushed can": [
+     0.6821795390818299,
+     0.8817161026314104
+    ],
+    "plastic bottle": [
+     0.3309345385376083,
+     0.575082854510185
+    ],
+    "paper cup": [
+     0.6637973165265748,
+     0.8687707895359299
+    ],
+    "takeout bag": [
+     0.7008000677353371,
+     0.8944231096286387
+    ],
+    "syringe": [
+     0.5068276736679672,
+     0.7437926115379172
+    ],
+    "glass shard": [
+     0.37734812427246284,
+     0.6226518757275372
+    ]
+   },
+   "by_surface": {
+    "smooth": {
+     "cigarette butt": 1.0,
+     "wrapper": 1.0,
+     "paper scrap": 1.0,
+     "crumpled paper": 1.0,
+     "bottle cap": 1.0,
+     "drink can": 1.0,
+     "crushed can": 1.0,
+     "plastic bottle": 0.5,
+     "paper cup": 1.0,
+     "takeout bag": 1.0,
+     "syringe": 1.0,
+     "glass shard": 1.0
+    },
+    "worn sidewalk": {
+     "cigarette butt": 0.9,
+     "wrapper": 0.35,
+     "paper scrap": 0.05,
+     "crumpled paper": 1.0,
+     "bottle cap": 1.0,
+     "drink can": 1.0,
+     "crushed can": 1.0,
+     "plastic bottle": 0.6,
+     "paper cup": 1.0,
+     "takeout bag": 1.0,
+     "syringe": 0.9,
+     "glass shard": 0.45
+    },
+    "bumpy park ground": {
+     "cigarette butt": 0.0,
+     "wrapper": 0.0,
+     "paper scrap": 0.0,
+     "crumpled paper": 0.4,
+     "bottle cap": 0.35,
+     "drink can": 0.4,
+     "crushed can": 0.4,
+     "plastic bottle": 0.25,
+     "paper cup": 0.35,
+     "takeout bag": 0.45,
+     "syringe": 0.0,
+     "glass shard": 0.05
+    }
+   },
+   "mix": 0.6153333333333334,
+   "mix_by_surface": {
+    "smooth": 0.97,
+    "worn sidewalk": 0.7025,
+    "bumpy park ground": 0.1735
+   },
+   "hazard": 0.5666666666666667,
+   "jams_per_100": 18.333333333333332,
+   "joules_per_trial": 0.0,
+   "sim_failures": 0
+  },
+  "first paddle": {
+   "items": {
+    "cigarette butt": 0.95,
+    "wrapper": 0.7333333333333333,
+    "paper scrap": 0.7666666666666667,
+    "crumpled paper": 0.8333333333333334,
+    "bottle cap": 0.9833333333333333,
+    "drink can": 0.0,
+    "crushed can": 0.35,
+    "plastic bottle": 0.0,
+    "paper cup": 0.0,
+    "takeout bag": 0.0,
+    "syringe": 0.7166666666666667,
+    "glass shard": 0.7666666666666667
+   },
+   "range": {
+    "cigarette butt": [
+     0.8629926537490016,
+     0.9828508088208587
+    ],
+    "wrapper": [
+     0.6099104639810864,
+     0.8286750351292115
+    ],
+    "paper scrap": [
+     0.6456348865960799,
+     0.8556056838156892
+    ],
+    "crumpled paper": [
+     0.7196814850279218,
+     0.9068692279867896
+    ],
+    "bottle cap": [
+     0.911446617732205,
+     0.9970519161391264
+    ],
+    "drink can": [
+     -6.521353384539763e-18,
+     0.060173930477932895
+    ],
+    "crushed can": [
+     0.24167601723815485,
+     0.47637616190522497
+    ],
+    "plastic bottle": [
+     -6.521353384539763e-18,
+     0.060173930477932895
+    ],
+    "paper cup": [
+     -6.521353384539763e-18,
+     0.060173930477932895
+    ],
+    "takeout bag": [
+     -6.521353384539763e-18,
+     0.060173930477932895
+    ],
+    "syringe": [
+     0.5923247495026484,
+     0.8149332139569141
+    ],
+    "glass shard": [
+     0.6456348865960799,
+     0.8556056838156892
+    ]
+   },
+   "by_surface": {
+    "smooth": {
+     "cigarette butt": 0.95,
+     "wrapper": 0.9,
+     "paper scrap": 1.0,
+     "crumpled paper": 0.9,
+     "bottle cap": 1.0,
+     "drink can": 0.0,
+     "crushed can": 0.2,
+     "plastic bottle": 0.0,
+     "paper cup": 0.0,
+     "takeout bag": 0.0,
+     "syringe": 0.85,
+     "glass shard": 1.0
+    },
+    "worn sidewalk": {
+     "cigarette butt": 1.0,
+     "wrapper": 0.9,
+     "paper scrap": 0.95,
+     "crumpled paper": 0.8,
+     "bottle cap": 0.95,
+     "drink can": 0.0,
+     "crushed can": 0.55,
+     "plastic bottle": 0.0,
+     "paper cup": 0.0,
+     "takeout bag": 0.0,
+     "syringe": 0.75,
+     "glass shard": 1.0
+    },
+    "bumpy park ground": {
+     "cigarette butt": 0.9,
+     "wrapper": 0.4,
+     "paper scrap": 0.35,
+     "crumpled paper": 0.8,
+     "bottle cap": 1.0,
+     "drink can": 0.0,
+     "crushed can": 0.3,
+     "plastic bottle": 0.0,
+     "paper cup": 0.0,
+     "takeout bag": 0.0,
+     "syringe": 0.55,
+     "glass shard": 0.3
+    }
+   },
+   "mix": 0.6388333333333334,
+   "mix_by_surface": {
+    "smooth": 0.7060000000000001,
+    "worn sidewalk": 0.7070000000000001,
+    "bumpy park ground": 0.5035000000000001
+   },
+   "hazard": 0.7416666666666667,
+   "jams_per_100": 208.19444444444446,
+   "joules_per_trial": 6.993678253003083,
+   "sim_failures": 0
+  },
+  "open reel": {
+   "items": {
+    "cigarette butt": 0.9166666666666666,
+    "wrapper": 0.7,
+    "paper scrap": 0.6833333333333333,
+    "crumpled paper": 1.0,
+    "bottle cap": 1.0,
+    "drink can": 0.8666666666666667,
+    "crushed can": 0.7166666666666667,
+    "plastic bottle": 0.6333333333333333,
+    "paper cup": 0.9,
+    "takeout bag": 0.9833333333333333,
+    "syringe": 0.8,
+    "glass shard": 0.7
+   },
+   "range": {
+    "cigarette butt": [
+     0.8193083153188752,
+     0.963880075949514
+    ],
+    "wrapper": [
+     0.5749105303360957,
+     0.8010198974727311
+    ],
+    "paper scrap": [
+     0.5576599505698346,
+     0.7869429415882567
+    ],
+    "crumpled paper": [
+     0.939826069522067,
+     0.9999999999999998
+    ],
+    "bottle cap": [
+     0.939826069522067,
+     0.9999999999999998
+    ],
+    "drink can": [
+     0.758346054099279,
+     0.9308597302169036
+    ],
+    "crushed can": [
+     0.5923247495026484,
+     0.8149332139569141
+    ],
+    "plastic bottle": [
+     0.5068276736679672,
+     0.7437926115379172
+    ],
+    "paper cup": [
+     0.7985030550748896,
+     0.9533578005427641
+    ],
+    "takeout bag": [
+     0.911446617732205,
+     0.9970519161391264
+    ],
+    "syringe": [
+     0.6821795390818299,
+     0.8817161026314104
+    ],
+    "glass shard": [
+     0.5749105303360957,
+     0.8010198974727311
+    ]
+   },
+   "by_surface": {
+    "smooth": {
+     "cigarette butt": 1.0,
+     "wrapper": 0.85,
+     "paper scrap": 0.9,
+     "crumpled paper": 1.0,
+     "bottle cap": 1.0,
+     "drink can": 0.9,
+     "crushed can": 0.35,
+     "plastic bottle": 0.8,
+     "paper cup": 1.0,
+     "takeout bag": 1.0,
+     "syringe": 0.9,
+     "glass shard": 1.0
+    },
+    "worn sidewalk": {
+     "cigarette butt": 1.0,
+     "wrapper": 0.8,
+     "paper scrap": 0.85,
+     "crumpled paper": 1.0,
+     "bottle cap": 1.0,
+     "drink can": 0.85,
+     "crushed can": 0.8,
+     "plastic bottle": 0.6,
+     "paper cup": 0.85,
+     "takeout bag": 1.0,
+     "syringe": 0.85,
+     "glass shard": 0.95
+    },
+    "bumpy park ground": {
+     "cigarette butt": 0.75,
+     "wrapper": 0.45,
+     "paper scrap": 0.3,
+     "crumpled paper": 1.0,
+     "bottle cap": 1.0,
+     "drink can": 0.85,
+     "crushed can": 1.0,
+     "plastic bottle": 0.5,
+     "paper cup": 0.85,
+     "takeout bag": 0.95,
+     "syringe": 0.65,
+     "glass shard": 0.15
+    }
+   },
+   "mix": 0.8341666666666666,
+   "mix_by_surface": {
+    "smooth": 0.913,
+    "worn sidewalk": 0.8905000000000001,
+    "bumpy park ground": 0.6990000000000001
+   },
+   "hazard": 0.75,
+   "jams_per_100": 66.52777777777777,
+   "joules_per_trial": 0.7278522757115284,
+   "sim_failures": 0
+  },
+  "wheels back": {
+   "items": {
+    "cigarette butt": 1.0,
+    "wrapper": 0.65,
+    "paper scrap": 0.7166666666666667,
+    "crumpled paper": 1.0,
+    "bottle cap": 1.0,
+    "drink can": 0.8333333333333334,
+    "crushed can": 0.5333333333333333,
+    "plastic bottle": 0.75,
+    "paper cup": 0.9,
+    "takeout bag": 0.9,
+    "syringe": 0.8166666666666667,
+    "glass shard": 0.85
+   },
+   "range": {
+    "cigarette butt": [
+     0.939826069522067,
+     0.9999999999999998
+    ],
+    "wrapper": [
+     0.5236238380947751,
+     0.7583239827618451
+    ],
+    "paper scrap": [
+     0.5923247495026484,
+     0.8149332139569141
+    ],
+    "crumpled paper": [
+     0.939826069522067,
+     0.9999999999999998
+    ],
+    "bottle cap": [
+     0.939826069522067,
+     0.9999999999999998
+    ],
+    "drink can": [
+     0.7196814850279218,
+     0.9068692279867896
+    ],
+    "crushed can": [
+     0.4089320867113511,
+     0.65372298459012
+    ],
+    "plastic bottle": [
+     0.627676890545152,
+     0.8422361442158816
+    ],
+    "paper cup": [
+     0.7985030550748896,
+     0.9533578005427641
+    ],
+    "takeout bag": [
+     0.7985030550748896,
+     0.9533578005427641
+    ],
+    "syringe": [
+     0.7008000677353371,
+     0.8944231096286387
+    ],
+    "glass shard": [
+     0.7388517410884039,
+     0.9190265075770431
+    ]
+   },
+   "by_surface": {
+    "smooth": {
+     "cigarette butt": 1.0,
+     "wrapper": 0.35,
+     "paper scrap": 0.8,
+     "crumpled paper": 1.0,
+     "bottle cap": 1.0,
+     "drink can": 0.95,
+     "crushed can": 0.05,
+     "plastic bottle": 0.75,
+     "paper cup": 0.95,
+     "takeout bag": 1.0,
+     "syringe": 0.85,
+     "glass shard": 0.95
+    },
+    "worn sidewalk": {
+     "cigarette butt": 1.0,
+     "wrapper": 0.65,
+     "paper scrap": 0.7,
+     "crumpled paper": 1.0,
+     "bottle cap": 1.0,
+     "drink can": 0.85,
+     "crushed can": 0.55,
+     "plastic bottle": 0.8,
+     "paper cup": 0.85,
+     "takeout bag": 0.85,
+     "syringe": 0.85,
+     "glass shard": 0.85
+    },
+    "bumpy park ground": {
+     "cigarette butt": 1.0,
+     "wrapper": 0.95,
+     "paper scrap": 0.65,
+     "crumpled paper": 1.0,
+     "bottle cap": 1.0,
+     "drink can": 0.7,
+     "crushed can": 1.0,
+     "plastic bottle": 0.7,
+     "paper cup": 0.9,
+     "takeout bag": 0.85,
+     "syringe": 0.75,
+     "glass shard": 0.75
+    }
+   },
+   "mix": 0.8395,
+   "mix_by_surface": {
+    "smooth": 0.785,
+    "worn sidewalk": 0.837,
+    "bumpy park ground": 0.8965
+   },
+   "hazard": 0.8333333333333333,
+   "jams_per_100": 66.38888888888889,
+   "joules_per_trial": 0.8467833204608978,
+   "sim_failures": 0
+  }
+ }
+}

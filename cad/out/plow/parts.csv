@@ -1,0 +1,27 @@
+part,quantity,how it is made,x mm,y mm,z mm,volume cm3
+side_panel,2,sheet,360,4,222,200.2
+floor,1,sheet,260,300,4,312.0
+bulkhead,1,sheet,4,300,222,266.4
+tail,1,sheet,4,300,222,266.4
+dry_box_floor,1,sheet,92,300,4,110.4
+dry_box_lid,1,sheet,100,308,4,123.2
+corner_bracket,8,print,24,24,24,3.5
+drive_motor,2,bought,25,70,25,28.6
+motor_mount,2,print,47,26,37,30.7
+wheel,2,print,96,24,96,54.8
+tire,2,cut from inner tube,100,24,100,14.8
+skid_wheel_fork,2,print,34,30,81,11.7
+front_wheel,2,print,50,16,50,30.9
+battery_3x18650,1,bought,56,65,18,51.9
+battery_tray,1,print,66,74,24,31.5
+driver_board,1,bought,46,34,5,2.8
+stop_button,1,bought,28,28,18,9.2
+blade,1,sheet,4,380,98,149.0
+blade_wiper,1,vinyl or rubber sheet,3,380,30,34.2
+wing,2,sheet,170,4,108,63.5
+mast,1,bought,16,16,166,14.6
+mast_foot,1,print,44,44,30,15.6
+camera_head,1,print,39,36,48,16.1
+esp32_camera_board,1,bought,8,27,40,3.5
+flag_pole,1,bought,4,4,700,8.8
+flag,1,bought,190,1,130,9.9

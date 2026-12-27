@@ -1,0 +1,19 @@
+BeautifySJ removed over 14 million lb of trash in a year (August 2025) | https://citizenportal.ai/articles/6501948/california/santa-clara-county/san-jose/beautifysj-reports-sharp-cleanup-numbers-but-public-commenters-raise-concerns-about-columbus-park-encampment-abatements
+BeautifySJ budget and staffing, 2023 | https://sanjosespotlight.com/san-jose-blight-program-buried-in-trash-cleanup-illegal-dumping-beautify-sj/
+Keep America Beautiful national litter study: piece sizes and materials | https://kab.org/litter-study-summary-report-may-2021_final_05172021
+Keep America Beautiful litter study, 2025 update | https://kab.org/litter-study/
+Bay Area trash loads to storm drains, Water Board staff report, December 2025 | https://www.waterboards.ca.gov/sanfranciscobay/board_info/agendas/2025/December/8_ssr.pdf
+San Jose street sweeping schedule | https://www.sanjoseca.gov/your-government/departments-offices/transportation/streets/street-sweeping
+San Jose sidewalk repair rules, half-inch limit | https://www.sanjoseca.gov/your-government/departments-offices/transportation/streets/sidewalks-curb-ramps
+San Jose delivery robot rules being drafted, July 2026 | https://localnewsmatters.org/2026/07/27/san-jose-to-develop-rules-for-delivery-robots/
+San Jose park rules on vehicles, chapter 13.44 | https://gocodebook.com/library/us/ca/san-jose-zoning/title-13/chapter-13.44
+California sharps container rules, section 118285 | https://california.public.law/codes/health_and_safety_code_section_118285
+Handling needles without touching them, Massachusetts guidance | https://www.mass.gov/doc/syringe-safety-for-non-healthcare-workers/download
+A park litter robot that compared six pickup heads | https://arxiv.org/pdf/2601.11876
+TACO litter photos and how well software finds small pieces | https://arxiv.org/abs/2003.06975
+ESP32 camera boards and prices | https://www.espboards.dev/blog/esp32-camera-modules-compared/
+Reading printed tags on an ESP32 | https://github.com/raspiduino/apriltag-esp32
+MARPY, an open source robot with a $40 to $55 parts list | https://raw.githubusercontent.com/LevinTamir/MARPY/main/docs/bom.md
+JGA25-370 gearmotor prices | https://www.aliexpress.com/w/wholesale-jga25-370-motor.html
+JGA25-370 gearmotor specifications | https://www.seeedstudio.com/JGA25-370-Geared-Motor-p-4119.html
+US import duties on Chinese electronics | https://china-electronics.com/shipping/us-customs-duties/

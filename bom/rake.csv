@@ -1,0 +1,26 @@
+part,quantity,cost building one ($),"cost each at 1,000 ($)",one-off price from,"1,000 price from"
+"ESP32-CAM board, camera, USB base",1,11.00,5.00,seen: https://www.espboards.dev/blog/esp32-camera-modules-compared/,seen: https://www.espboards.dev/blog/esp32-camera-modules-compared/
+"Drive gearmotor with encoder, 12 V",2,9.34,6.96,seen: https://www.aliexpress.com/w/wholesale-jga25-370-motor.html,seen: https://www.aliexpress.com/w/wholesale-jga25-370-motor.html
+MPU6050 motion sensor,1,2.00,1.20,seen: https://raw.githubusercontent.com/LevinTamir/MARPY/main/docs/bom.md,estimate
+Pin expander board (the camera uses up the ESP32's pins),1,2.00,0.70,estimate,estimate
+VL53L0X distance sensor,1,3.80,1.60,seen: eBay listing 294089704191,estimate
+"18650 cell, 2,500 mAh",3,9.00,7.80,seen: ufinebattery 18650 price guide,seen: ufinebattery 18650 price guide
+Battery holder and 3-cell protection board,1,5.00,2.00,seen: https://raw.githubusercontent.com/LevinTamir/MARPY/main/docs/bom.md,estimate
+Step-down converter,1,2.00,0.60,seen: https://raw.githubusercontent.com/LevinTamir/MARPY/main/docs/bom.md,estimate
+"Stop button, switch, fuse",1,3.00,1.50,estimate,estimate
+Camera mast and flag,1,3.00,1.20,estimate,estimate
+Inner tube for tires,1,0.50,0.30,estimate,estimate
+"Screws, wire, connectors",1,4.00,2.00,estimate,estimate
+TB6612 motor driver,2,7.84,3.00,seen: eBay listing 275350192904,estimate
+"Pickup gearmotor with encoder, 12 V",1,4.67,3.48,seen: https://www.aliexpress.com/w/wholesale-jga25-370-motor.html,seen: https://www.aliexpress.com/w/wholesale-jga25-370-motor.html
+Clear plastic for lid and hood,1,2.00,1.00,estimate,estimate
+Vinyl for flaps and lip,1,2.00,0.80,estimate,estimate
+8 mm steel rod,1,2.00,1.00,estimate,estimate
+608 bearing,2,1.00,0.40,estimate,estimate
+Round belt,1,1.50,0.50,estimate,estimate
+Spring wire tines,1,4.00,1.50,estimate,estimate
+"Corrugated plastic sheet, 0.66 m2 with offcuts",1,7.35,3.30,seen: Home Depot item 202489118 ($33.10 per 4x8 ft sheet in a 10 pack),estimate
+"PETG filament, 387 g",1,5.03,2.32,estimate,estimate
+"Import duty on electronics, 25%",1,16.54,9.19,seen: https://china-electronics.com/shipping/us-customs-duties/ (middle of range),same
+"Shipping, per bot",1,10.00,2.00,estimate,estimate
+TOTAL,,118.57,59.34,,
